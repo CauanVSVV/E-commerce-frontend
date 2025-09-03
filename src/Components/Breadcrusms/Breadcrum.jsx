@@ -1,6 +1,6 @@
 import React from 'react'
 import './Bradecrum.css'
-import arrow_icon from '../Assets/arrow.png'
+import arrow_icon from '../Assets/arrow_icon.svg'
 
 const Breadcrum = (props) => {
 const {product} = props
