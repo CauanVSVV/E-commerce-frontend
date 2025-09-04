@@ -48,10 +48,10 @@
 
 @media (max-width: 500px) {
     .breadcrum{
-        font-size: 1px;
+        font-size: 9px;
     }
 
     .breadcrum img{
-        width: 10px;
+        width: 8px;
     }
 }
