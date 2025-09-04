@@ -151,9 +151,9 @@
     }
 
     /* Talvez tirar o none */
-    .hero-right img {
+    /* .hero-right img {
         display: none;
-    }
+    } */
     
     .hero-left h2 {
         font-size: 18px;
