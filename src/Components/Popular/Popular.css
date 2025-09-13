@@ -3,7 +3,7 @@
     flex-direction: column;
     align-items: center;
     gap: 10px;
-    height: 60vh;
+    height: 100vh;
 }
 
 .popular h1 {
@@ -27,7 +27,7 @@
 
 @media (max-width: 1280px) {
     .popular {
-        height: 50vh;
+        height: 70vh;
     }
 
     .popular h1 {
@@ -47,7 +47,7 @@
 
 @media (max-width: 1024px) {
     .popular {
-        height: 40vh;
+        height: 60vh;
     }
 
     .popular h1 {
@@ -67,7 +67,7 @@
 
 @media (max-width: 800px) {
     .popular {
-        height: 30vh;
+        height: 50vh;
         gap: 6px;
     }
 
@@ -86,7 +86,7 @@
 
 @media (max-width: 500px) {
     .popular {
-        height: 58vh;
+        height: 90vh;
     }
 
     .popular-item {
