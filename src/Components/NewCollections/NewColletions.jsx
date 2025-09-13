@@ -1,9 +1,16 @@
-import React from "react";
-import "./NewColletions.css";
-import new_collections from "../Assets/new_collections";
+import React, { useEffect, useState } from "react";
+import "./NewColletions.css"; 
 import Item from "../Item/Item";
 
 const NewColletions = () => {
+  const [new_collections, setNew_Collections] = useState([]);
+
+  useEffect(() => {
+    fetch("http://localhost:4000/newcollections")
+      .then((response) => response.json())
+      .then((data) => {setNew_Collections(data)});
+  }, []);
+
   return (
     <div className="new-colletions">
       <h1>NEW COLLECTIONS</h1>
