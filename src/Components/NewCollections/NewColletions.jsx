@@ -1,12 +1,13 @@
 import React, { useEffect, useState } from "react";
 import "./NewColletions.css"; 
 import Item from "../Item/Item";
+import { API_BASE_URL } from "../../config";
 
 const NewColletions = () => {
   const [new_collections, setNew_Collections] = useState([]);
 
   useEffect(() => {
-    fetch("http://localhost:4000/newcollections")
+    fetch(`${API_BASE_URL}/newcollections`)
       .then((response) => response.json())
       .then((data) => {setNew_Collections(data)});
   }, []);
