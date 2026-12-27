@@ -1,12 +1,42 @@
-# React + Vite
+# E-commerce
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Interface de uma loja de roupas, com catálogo por categoria, página de produto, carrinho e login.
 
-Currently, two official plugins are available:
+![Página inicial da loja](docs/capa.webp)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## O que faz
 
-## Expanding the ESLint configuration
+- Página inicial com destaques e novas coleções.
+- Catálogo separado em masculino, feminino e infantil.
+- Página de produto com itens relacionados.
+- Carrinho com quantidade, remoção e total.
+- Cadastro e login. Com a conta aberta, o carrinho fica salvo no servidor.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Como funciona
+
+- Os produtos e o carrinho ficam em um contexto do React (`src/Context/ShopContext.jsx`), usado pelas páginas e pelo contador do menu.
+- Depois do login, o token fica no `localStorage` e acompanha as chamadas do carrinho.
+
+## Tecnologias
+
+React 19, Vite, React Router, Context API e CSS.
+
+## Rodando localmente
+
+```bash
+git clone https://github.com/CauanVSVV/E-commerce-frontend.git
+cd E-commerce-frontend
+yarn
+yarn dev
+```
+
+O projeto abre em http://localhost:5173.
+
+Este repositório tem só a interface. O catálogo, o login e o carrinho salvo dependem de uma API em `http://localhost:4000`, que não é pública. O endereço pode ser trocado em `src/config.js`.
+
+| Rota da API | Uso |
+| --- | --- |
+| `GET /allproducts` | Lista de produtos |
+| `POST /signup` e `POST /login` | Cadastro e login |
+| `POST /getcart` | Carrinho da pessoa logada |
+| `POST /addtocart` e `POST /removefromcart` | Alterações no carrinho |
